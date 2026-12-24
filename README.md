@@ -25,7 +25,7 @@ Play BOX TV 4B (KaonMedia, Android TV 11).
   w sieci domowej i steruje radiem: stacje, odbiorniki, głośność i stop.
   Też do pobrania z Ustawienia → **Aplikacje Hedwig**.
 - **Hedwig Odtwarzacz** (po angielsku *Hedwig Player*) — czyta płyty
-  DVD-Video bezpośrednio z napędu USB na boksach, których system płyt nie
+  DVD-Video bezpośrednio z napędu USB na boxach, których system płyt nie
   widzi, i podaje film do odtwarzacza VLC. Działa samodzielnie oraz jako
   zakładka Odtwarzacz w launcherze. W wydaniu tego repozytorium jest jego
   wczesna wersja (HedwigDVD.apk); nowsze wersje są w testach beta.
@@ -35,7 +35,7 @@ Play BOX TV 4B (KaonMedia, Android TV 11).
   W testach beta.
 
 Do rodziny należy też **Hedwig Pilot** — programowy pilot Bluetooth dla
-Ubuntu, który steruje boksami z komputera. Mieszka w repozytorium
+Ubuntu, który steruje boxami z komputera. Mieszka w repozytorium
 [Ubuntu-Jadwinia](https://github.com/UncleHoSzczecin/Ubuntu-Jadwinia).
 
 Wszystkie aplikacje rodziny są w pełni samodzielne: żaden program
